@@ -1,0 +1,6 @@
+{
+  "name": "E-Business Shop",
+  "description": "A fully functional E-Business Android app with interactive product catalog, shopping cart, checkout, local persistent Room Database for product details and orders, search, categories, and responsive Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
